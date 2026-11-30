@@ -11,7 +11,7 @@ import (
 	"fmt"
 	"log"
 
-	"event-ruler"
+	"ruler"
 )
 
 func main() {
@@ -44,13 +44,13 @@ This port evaluates each compiled rule. Match time grows with the number of rule
 The module path is `event-ruler` and the package name is `ruler`.
 
 ```bash
-go get event-ruler
+go get github.com/poovarasanvasudevan/ruler
 ```
 
 From this repository:
 
 ```go
-import "event-ruler"
+import "ruler"
 ```
 
 ## Usage
